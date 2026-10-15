@@ -1,17 +1,29 @@
-Arbitrary Precision Calculator
+# Arbitrary Precision Calculator (APC)
 
-An Arbitrary Precision Calculator is a command-line based application designed to perform arithmetic operations on numbers of unlimited length, overcoming the size limitations of standard built-in data types such as int or long.
+A command-line calculator in **C** that performs arithmetic on integers larger than standard built-in numeric types can represent.
 
-This calculator represents numbers using dynamic data structures, enabling accurate computation on very large integers without loss of precision.
-It supports fundamental arithmetic operations like addition, subtraction, multiplication, and division, making it suitable for academic learning, competitive programming, and systems-level practice.
+## Overview
+The project represents large numbers using a linked-list-based data structure and processes digits to perform arithmetic without relying on fixed-width integer storage for the entire value.
 
-The project focuses on:
+## Highlights
+- Arbitrary-precision integer arithmetic
+- Doubly linked list representation
+- Modular implementation of arithmetic operations
+- Validation and helper routines
 
-Handling large numbers digit by digit
+## Concepts Practised
+- Dynamic memory management and pointers
+- Doubly linked lists
+- Arithmetic algorithms and edge cases
+- Modular C programming and debugging
 
-Efficient memory management
+## Getting Started
+Review the source files and Makefile, if present, for the project's exact build and run commands.
 
-Clear modular design for each operation
+## Project Details
+- **Language:** C
+- **Data structure:** Doubly linked list
+- **Focus:** Data structures, algorithms, and memory management
 
-
-This implementation is ideal for understanding how high-precision arithmetic works internally and how calculators manage numbers beyond machine-level constraints.
+---
+Built to strengthen understanding of linked lists and arithmetic implementation in C.
